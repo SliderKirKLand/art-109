@@ -1,0 +1,64 @@
+body, html {
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+    font-family: 'SF';
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: hidden;
+}
+
+@font-face {
+  font-family: 'SF';
+  src: url('fonts/SFUIDisplay-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gopher';
+  src: url('fonts/Gopher-Black.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+.back-button {
+  font-family: 'Gopher';
+  position: absolute;
+  border-radius: 20px;
+  border: 1px solid #4cd964;
+  background-color: #4cd964; 
+  font-size: 20px;
+  width: 160px;
+  height: 50px;
+  top: 10px;
+  left: 10px;
+}
+
+.back-button:hover {
+  background-color: #fff; /* Color when hovering over the button */
+  color: #000; /* Text color when hovering over the button */
+}
+/* ===== Scrollbar CSS ===== */
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #707070 #ffffff;
+  }
+
+  /* Chrome, Edge, and Safari */
+  *::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #707070;
+    border-radius: 10px;
+    border: 3px none #ffffff;
+  }

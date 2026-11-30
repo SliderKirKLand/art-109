@@ -1,0 +1,105 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'Gopher', sans-serif;
+    background-color: #1f1f1f;
+}
+
+@font-face {
+    font-family: 'Gopher';
+    src: url('fonts/Gopher-Black.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+.container {
+    position: relative;
+    width: 20%;
+    height: 10vh; /* Adjust height as needed */
+    top: 50px;
+    left: 750px;
+}
+
+.container2 {
+    position: relative;
+    width: 20%;
+    height: 10vh; /* Adjust height as needed */
+    top: 200px;
+    left: 1250px;
+}
+
+.container3 {
+    position: relative;
+    width: 20%;
+    height: 10vh; /* Adjust height as needed */
+    top: 250px;
+    left: 170px;
+}
+
+.main-menu {
+    text-align: center;
+    color: #ffff00; /* Text color as seen in the image */
+    padding-top: 50px; /* Adjust based on your actual design */
+}
+
+.menu-options {
+    margin-top: 50px; /* Adjust based on your actual design */
+}
+
+.menu-button {
+    font-family: 'Gopher';
+    position: relative;
+    display: block;
+    width: 500px; /* Adjust based on your actual design */
+    margin: 20px auto; /* Spacing and centering */
+    padding: 15px;
+    font-size: 20px; /* Adjust based on your actual design */
+    color: #fff; /* Button text color */
+    border: none;
+    border-radius: 25px; /* Rounded corners for buttons */
+
+}
+
+.notification-bubble {
+    position: absolute;
+    top: -10px; /* Adjust as needed */
+    right: -10px; /* Adjust as needed */
+    width: 20px; /* Adjust size as needed */
+    height: 20px; /* Adjust size as needed */
+    background-color: #ff3b30;
+    color: white;
+    border-radius: 50%; /* Circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px; /* Adjust as needed */
+    border: 2px solid black; /* To separate the bubble from the button background */
+  }
+
+.menu-button#receiveMsg { background-color: #e47c84; }
+.menu-button#infoLeak { background-color: #5856d6; }
+.menu-button#whatToDo { background-color: #4cd964; }
+
+.menu-button:hover {
+    background-color: #fff; /* Color when hovering over the button */
+    color: #000; /* Text color when hovering over the button */
+}
+
+.back-button {
+    font-family: 'Gopher';
+    position: absolute;
+    border-radius: 20px;
+    border: none;
+    background-color: #ffff00; 
+    font-size: 20px;
+    width: 160px;
+    height: 50px;
+    top: 10px;
+    left: 10px;
+  }
+  
+  .back-button:hover {
+    background-color: #fff; /* Color when hovering over the button */
+    color: #000; /* Text color when hovering over the button */
+  }
